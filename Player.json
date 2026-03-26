@@ -1,0 +1,46 @@
+{
+    "player":[
+        {
+            "image":"img/img1.png",
+            "firstname": "Rubén",
+            "name": "Ayala",
+            "birthdate" : "8 janvier 1950",
+            "biography":"En tant qu'attaquant, Rubén Ayala est international argentin à 25 reprises (1969-1974) pour 11 buts."
+        },
+        {
+            "image":"img/img2.png",
+            "firstname": "Jaroslav",
+            "name": "Pollák",
+            "birthdate" : "11 juillet 1947",
+            "biography":"En tant que défenseur, il fut international tchécoslovaque à 49 reprises (1968-1976) pour un but. Il participa à la Coupe du monde de football de 1970, au Mexique."
+        },
+        {
+            "image":"img/img3.png",
+            "firstname": "Andrzej",
+            "name": "Szarmach",
+            "birthdate" : "3 octobre 1950",
+            "biography":"Footballeur international puis entraîneur polonais. Il évolue au poste d'avant-centre de la fin des années 1960 à la fin des années 1980."
+        },
+        {
+            "image":"img/img4.png",
+            "firstname": "Johan",
+            "name": "Cruyff",
+            "birthdate" : "25 avril 1947",
+            "biography":"Footballeur international néerlandais, qui évoluait au poste d'attaquant, avant de devenir entraîneur."
+        },
+        {
+            "image":"img/img5.png",
+            "firstname": "Jacques",
+            "name": "Santini",
+            "birthdate" : "25 avril 1952",
+            "biography":"Il fut le sélectionneur des Bleus du 21 août 2002 au 25 juin 2004. Il est actuellement manager général du Paris Football Club."
+        },
+        {
+            "image":"img/img6.png",
+            "firstname": "Carlo",
+            "name": "Ancelotti",
+            "birthdate" : "10 juin 1959",
+            "biography":"Surnommé Carletto ou Il mister, le milieu de terrain connaît une brillante carrière à l'AS Rome, où il porte le brassard de capitaine et remporte un titre de champion d'Italie et quatre coupes nationales."
+        }
+    ]
+}
